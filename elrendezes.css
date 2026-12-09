@@ -20,10 +20,9 @@ nav{
 article{
     display: grid;
     grid-template-columns: 2fr 1fr;
-    grid-template-rows: 2fr 1fr;
-    grid-template-areas: "s1 s1 k1"
-                         "s2 s2 k2"
-                         "s3 s3 k3";
+    grid-template-areas: "s1 k1"
+                         "s2 k2"
+                         "s3 k3";
     grid-area: ar;
 }
 
