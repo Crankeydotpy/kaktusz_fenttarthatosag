@@ -1,0 +1,47 @@
+*{
+    box-sizing: border-box;
+}
+
+main{
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-areas: "h h h"
+                         "n n n"
+                         "ar ar ar"
+                         "f f f";
+}
+nav{
+    display: grid;
+    grid-template-rows: 1fr;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 100px;
+    grid-area: n;
+}
+
+article{
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    grid-template-rows: 2fr 1fr;
+    grid-template-areas: "s1 s1 k1"
+                         "s2 s2 k2"
+                         "s3 s3 k3";
+    grid-area: ar;
+}
+
+.szoveg1{
+    grid-area: s1;
+}
+.kep1{
+    grid-area: k1;
+}
+.szoveg2{
+    grid-area: s2;
+}
+.kep2{
+    grid-area: k2;
+}
+.szoveg3{
+    grid-area: s3;
+}
+.kep3{
+    grid-area: k3;
+}
