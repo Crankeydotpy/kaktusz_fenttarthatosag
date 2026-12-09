@@ -1,0 +1,52 @@
+*{
+    box-sizing: border-box;
+}
+main{
+    color:mediumblue
+}
+a{
+    text-decoration: none;
+    color: mediumblue;
+    padding: 20px;
+    background-color: lime;
+    border-radius: 25px;
+}
+img {
+    max-width: 100%;
+    padding: 20px;
+    background-color:lime;
+    border-radius: 25px;
+}
+.kep1{
+     max-width: 100%;
+    padding: 20px;
+    background-color:darkgreen;
+     border-radius: 25px;
+}
+.szoveg1{
+    padding:20px;
+    background-color: green;
+    border-radius: 25px;
+}
+.kep2{
+     max-width: 100%;
+    padding: 20px;
+    background-color:darkgreen;
+     border-radius: 25px;
+}
+.szoveg2{
+    padding:20px;
+    background-color: green;
+    border-radius: 25px;
+}
+.kep3{
+     max-width: 100%;
+    padding: 20px;
+    background-color:darkgreen;
+     border-radius: 25px;
+}
+.szoveg3{
+    padding:20px;
+    background-color: green;
+    border-radius: 25px;
+}
